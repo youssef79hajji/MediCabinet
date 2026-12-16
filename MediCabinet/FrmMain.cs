@@ -7,19 +7,66 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using MediCabinet.UserControls;
 
 namespace MediCabinet
 {
     public partial class FrmMain : Form
     {
+        private void btnDashboard_Click(object sender, EventArgs e) { AfficherPage(new UcDashbord()); }
+        private void btnCalendrier_Click(object sender, EventArgs e) { AfficherPage(new UcCalendrier()); }
+        private void btnPatients_Click(object sender, EventArgs e) { AfficherPage(new UcPatients()); }
+        private void btnMedecins_Click(object sender, EventArgs e) { AfficherPage(new UcMedecin()); }
+        private void btnMedicaments_Click(object sender, EventArgs e) { AfficherPage(new Login()); }
+        private void btnQuitter_Click(object sender, EventArgs e) { Application.Exit(); }
         public FrmMain()
         {
             InitializeComponent();
-        }
+            var fr = new System.Globalization.CultureInfo("fr-FR");
+            string jour = DateTime.Now.ToString("dddd d MMMM", fr);
+            lblDate.Text = char.ToUpper(jour[0]) + jour.Substring(1) + " · Cabinet Médical ISGA-FES";
 
+        }
+        private void AfficherPage(UserControl page)
+        {
+            while (pnlContent.Controls.Count > 0)
+                pnlContent.Controls[0].Dispose();  // retire l'ancienne page
+            page.Dock = DockStyle.Fill;
+            pnlContent.Controls.Add(page);
+        }
+        public void AllerVersMedecin()
+        {
+            btnMedecin.Checked = true;
+            AfficherPage(new UcMedecin());
+        }
         private void Form1_Load(object sender, EventArgs e)
         {
         
+        }
+
+        private void guna2Panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void guna2Button1_CheckedChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pnlTopBar_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void guna2PictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void guna2PictureBox2_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
