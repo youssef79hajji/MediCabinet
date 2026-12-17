@@ -148,6 +148,72 @@
             Elipsepicbannier = new Guna.UI2.WinForms.Guna2Elipse(components);
             label6 = new System.Windows.Forms.Label();
             lnkPlanning = new System.Windows.Forms.LinkLabel();
+            lblTitreAttente = new System.Windows.Forms.Label();
+            pnlNbAttente = new Guna.UI2.WinForms.Guna2Panel();
+            lblNbAttente = new System.Windows.Forms.Label();
+            lblDelaiMoyen = new System.Windows.Forms.Label();
+            sepAttente = new Guna.UI2.WinForms.Guna2Separator();
+            flpAttente = new System.Windows.Forms.FlowLayoutPanel();
+            lblAucunAttente = new System.Windows.Forms.Label();
+            att1 = new Guna.UI2.WinForms.Guna2Panel();
+            pnlRang1 = new Guna.UI2.WinForms.Guna2Panel();
+            lblRang1 = new System.Windows.Forms.Label();
+            lblAttNom1 = new System.Windows.Forms.Label();
+            lblAttInfo1 = new System.Windows.Forms.Label();
+            lblAttDuree1 = new System.Windows.Forms.Label();
+            btnAppeler1 = new Guna.UI2.WinForms.Guna2Button();
+            att2 = new Guna.UI2.WinForms.Guna2Panel();
+            pnlRang2 = new Guna.UI2.WinForms.Guna2Panel();
+            lblRang2 = new System.Windows.Forms.Label();
+            lblAttNom2 = new System.Windows.Forms.Label();
+            lblAttInfo2 = new System.Windows.Forms.Label();
+            lblAttDuree2 = new System.Windows.Forms.Label();
+            btnAppeler2 = new Guna.UI2.WinForms.Guna2Button();
+            att3 = new Guna.UI2.WinForms.Guna2Panel();
+            pnlRang3 = new Guna.UI2.WinForms.Guna2Panel();
+            lblRang3 = new System.Windows.Forms.Label();
+            lblAttNom3 = new System.Windows.Forms.Label();
+            lblAttInfo3 = new System.Windows.Forms.Label();
+            lblAttDuree3 = new System.Windows.Forms.Label();
+            btnAppeler3 = new Guna.UI2.WinForms.Guna2Button();
+            att4 = new Guna.UI2.WinForms.Guna2Panel();
+            pnlRang4 = new Guna.UI2.WinForms.Guna2Panel();
+            lblRang4 = new System.Windows.Forms.Label();
+            lblAttNom4 = new System.Windows.Forms.Label();
+            lblAttInfo4 = new System.Windows.Forms.Label();
+            lblAttDuree4 = new System.Windows.Forms.Label();
+            btnAppeler4 = new Guna.UI2.WinForms.Guna2Button();
+            cardStats = new Guna.UI2.WinForms.Guna2Panel();
+            lblTitreStats = new System.Windows.Forms.Label();
+            cpbProgression = new Guna.UI2.WinForms.Guna2CircleProgressBar();
+            lblProgTitre = new System.Windows.Forms.Label();
+            lblProgDetail = new System.Windows.Forms.Label();
+            tileRdv = new Guna.UI2.WinForms.Guna2Panel();
+            lblValRdv = new System.Windows.Forms.Label();
+            lblLibRdv = new System.Windows.Forms.Label();
+            tileAttente = new Guna.UI2.WinForms.Guna2Panel();
+            lblValAttente = new System.Windows.Forms.Label();
+            lblLibAttente = new System.Windows.Forms.Label();
+            tileTermines = new Guna.UI2.WinForms.Guna2Panel();
+            lblValTermines = new System.Windows.Forms.Label();
+            lblLibTermines = new System.Windows.Forms.Label();
+            tileAVenir = new Guna.UI2.WinForms.Guna2Panel();
+            lblValAVenir = new System.Windows.Forms.Label();
+            lblLibAVenir = new System.Windows.Forms.Label();
+            rdv4 = new Guna.UI2.WinForms.Guna2Panel();
+            btndetails4 = new Guna.UI2.WinForms.Guna2Button();
+            lblPatient4 = new System.Windows.Forms.Label();
+            lblHoraire4 = new System.Windows.Forms.Label();
+            pnldate4 = new Guna.UI2.WinForms.Guna2Panel();
+            lblJour4 = new System.Windows.Forms.Label();
+            lblNum4 = new System.Windows.Forms.Label();
+            rdv5 = new Guna.UI2.WinForms.Guna2Panel();
+            btndetails5 = new Guna.UI2.WinForms.Guna2Button();
+            lblPatient5 = new System.Windows.Forms.Label();
+            lblHoraire5 = new System.Windows.Forms.Label();
+            pnldate5 = new Guna.UI2.WinForms.Guna2Panel();
+            lblJour5 = new System.Windows.Forms.Label();
+            lblNum5 = new System.Windows.Forms.Label();
             cardBanner.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picBanniere).BeginInit();
             pnlStatus.SuspendLayout();
@@ -169,6 +235,25 @@
             pnldate2.SuspendLayout();
             rdv3.SuspendLayout();
             pnldate3.SuspendLayout();
+            pnlNbAttente.SuspendLayout();
+            flpAttente.SuspendLayout();
+            att1.SuspendLayout();
+            pnlRang1.SuspendLayout();
+            att2.SuspendLayout();
+            pnlRang2.SuspendLayout();
+            att3.SuspendLayout();
+            pnlRang3.SuspendLayout();
+            att4.SuspendLayout();
+            pnlRang4.SuspendLayout();
+            cardStats.SuspendLayout();
+            tileRdv.SuspendLayout();
+            tileAttente.SuspendLayout();
+            tileTermines.SuspendLayout();
+            tileAVenir.SuspendLayout();
+            rdv4.SuspendLayout();
+            pnldate4.SuspendLayout();
+            rdv5.SuspendLayout();
+            pnldate5.SuspendLayout();
             SuspendLayout();
             // 
             // cardBanner
@@ -282,6 +367,7 @@
             addPatient3.Size = new System.Drawing.Size(127, 32);
             addPatient3.TabIndex = 8;
             addPatient3.Text = "Ajouter Patient";
+            addPatient3.Click += addPatient_Click;
             // 
             // guna2Panel1
             // 
@@ -377,6 +463,7 @@
             addPatient1.Size = new System.Drawing.Size(127, 32);
             addPatient1.TabIndex = 10;
             addPatient1.Text = "Ajouter Patient";
+            addPatient1.Click += addPatient_Click;
             // 
             // pnlBadge1
             // 
@@ -471,6 +558,7 @@
             addPatient2.Size = new System.Drawing.Size(127, 32);
             addPatient2.TabIndex = 9;
             addPatient2.Text = "Ajouter Patient";
+            addPatient2.Click += addPatient_Click;
             // 
             // guna2Panel2
             // 
@@ -535,6 +623,12 @@
             cardAttente.BorderColor = System.Drawing.Color.FromArgb(226, 232, 238);
             cardAttente.BorderRadius = 15;
             cardAttente.BorderThickness = 1;
+            cardAttente.Controls.Add(lblTitreAttente);
+            cardAttente.Controls.Add(pnlNbAttente);
+            cardAttente.Controls.Add(lblDelaiMoyen);
+            cardAttente.Controls.Add(sepAttente);
+            cardAttente.Controls.Add(flpAttente);
+            cardAttente.Controls.Add(lblAucunAttente);
             cardAttente.CustomizableEdges = customizableEdges31;
             cardAttente.FillColor = System.Drawing.Color.White;
             cardAttente.Location = new System.Drawing.Point(24, 524);
@@ -542,6 +636,663 @@
             cardAttente.ShadowDecoration.CustomizableEdges = customizableEdges32;
             cardAttente.Size = new System.Drawing.Size(550, 340);
             cardAttente.TabIndex = 1;
+            // 
+            // lblTitreAttente
+            // 
+            lblTitreAttente.BackColor = System.Drawing.Color.Transparent;
+            lblTitreAttente.Font = new System.Drawing.Font("Poppins Light", 11F);
+            lblTitreAttente.ForeColor = System.Drawing.Color.FromArgb(21, 37, 46);
+            lblTitreAttente.Location = new System.Drawing.Point(20, 16);
+            lblTitreAttente.Name = "lblTitreAttente";
+            lblTitreAttente.Size = new System.Drawing.Size(190, 34);
+            lblTitreAttente.TabIndex = 0;
+            lblTitreAttente.Text = "Salle d'attente";
+            // 
+            // pnlNbAttente
+            // 
+            pnlNbAttente.BackColor = System.Drawing.Color.Transparent;
+            pnlNbAttente.BorderRadius = 12;
+            pnlNbAttente.Controls.Add(lblNbAttente);
+            pnlNbAttente.FillColor = System.Drawing.Color.FromArgb(255, 241, 194);
+            pnlNbAttente.Location = new System.Drawing.Point(210, 20);
+            pnlNbAttente.Name = "pnlNbAttente";
+            pnlNbAttente.Size = new System.Drawing.Size(40, 28);
+            pnlNbAttente.TabIndex = 1;
+            // 
+            // lblNbAttente
+            // 
+            lblNbAttente.BackColor = System.Drawing.Color.Transparent;
+            lblNbAttente.Font = new System.Drawing.Font("Poppins Light", 9F, System.Drawing.FontStyle.Bold);
+            lblNbAttente.ForeColor = System.Drawing.Color.FromArgb(146, 94, 0);
+            lblNbAttente.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            lblNbAttente.Location = new System.Drawing.Point(0, 0);
+            lblNbAttente.Name = "lblNbAttente";
+            lblNbAttente.Size = new System.Drawing.Size(40, 28);
+            lblNbAttente.TabIndex = 0;
+            lblNbAttente.Text = "4";
+            lblNbAttente.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblDelaiMoyen
+            // 
+            lblDelaiMoyen.BackColor = System.Drawing.Color.Transparent;
+            lblDelaiMoyen.Font = new System.Drawing.Font("Poppins Light", 8F);
+            lblDelaiMoyen.ForeColor = System.Drawing.Color.FromArgb(100, 116, 128);
+            lblDelaiMoyen.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            lblDelaiMoyen.Location = new System.Drawing.Point(300, 20);
+            lblDelaiMoyen.Name = "lblDelaiMoyen";
+            lblDelaiMoyen.Size = new System.Drawing.Size(230, 28);
+            lblDelaiMoyen.TabIndex = 2;
+            lblDelaiMoyen.Text = "Délai moyen : 11 min";
+            lblDelaiMoyen.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // sepAttente
+            // 
+            sepAttente.FillColor = System.Drawing.Color.FromArgb(226, 232, 238);
+            sepAttente.Location = new System.Drawing.Point(20, 56);
+            sepAttente.Name = "sepAttente";
+            sepAttente.Size = new System.Drawing.Size(510, 10);
+            sepAttente.TabIndex = 3;
+            // 
+            // flpAttente
+            // 
+            flpAttente.AutoScroll = true;
+            flpAttente.BackColor = System.Drawing.Color.Transparent;
+            flpAttente.Controls.Add(att1);
+            flpAttente.Controls.Add(att2);
+            flpAttente.Controls.Add(att3);
+            flpAttente.Controls.Add(att4);
+            flpAttente.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
+            flpAttente.Location = new System.Drawing.Point(16, 72);
+            flpAttente.Name = "flpAttente";
+            flpAttente.Size = new System.Drawing.Size(518, 256);
+            flpAttente.TabIndex = 4;
+            flpAttente.WrapContents = false;
+            // 
+            // lblAucunAttente
+            // 
+            lblAucunAttente.BackColor = System.Drawing.Color.Transparent;
+            lblAucunAttente.Font = new System.Drawing.Font("Poppins Light", 9F);
+            lblAucunAttente.ForeColor = System.Drawing.Color.FromArgb(100, 116, 128);
+            lblAucunAttente.Location = new System.Drawing.Point(20, 150);
+            lblAucunAttente.Name = "lblAucunAttente";
+            lblAucunAttente.Size = new System.Drawing.Size(510, 40);
+            lblAucunAttente.TabIndex = 5;
+            lblAucunAttente.Visible = false;
+            lblAucunAttente.Text = "Aucun patient en salle d'attente";
+            lblAucunAttente.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // att1
+            // 
+            att1.BackColor = System.Drawing.Color.Transparent;
+            att1.BorderRadius = 12;
+            att1.Controls.Add(btnAppeler1);
+            att1.Controls.Add(lblAttDuree1);
+            att1.Controls.Add(lblAttInfo1);
+            att1.Controls.Add(lblAttNom1);
+            att1.Controls.Add(pnlRang1);
+            att1.FillColor = System.Drawing.Color.FromArgb(247, 249, 251);
+            att1.Margin = new System.Windows.Forms.Padding(0, 0, 0, 6);
+            att1.Name = "att1";
+            att1.Size = new System.Drawing.Size(496, 58);
+            att1.TabIndex = 0;
+            // 
+            // pnlRang1
+            // 
+            pnlRang1.BackColor = System.Drawing.Color.Transparent;
+            pnlRang1.BorderRadius = 18;
+            pnlRang1.Controls.Add(lblRang1);
+            pnlRang1.FillColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            pnlRang1.Location = new System.Drawing.Point(12, 11);
+            pnlRang1.Name = "pnlRang1";
+            pnlRang1.Size = new System.Drawing.Size(36, 36);
+            pnlRang1.TabIndex = 0;
+            // 
+            // lblRang1
+            // 
+            lblRang1.BackColor = System.Drawing.Color.Transparent;
+            lblRang1.Font = new System.Drawing.Font("Poppins Light", 9F, System.Drawing.FontStyle.Bold);
+            lblRang1.ForeColor = System.Drawing.Color.White;
+            lblRang1.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            lblRang1.Location = new System.Drawing.Point(0, 0);
+            lblRang1.Name = "lblRang1";
+            lblRang1.Size = new System.Drawing.Size(36, 36);
+            lblRang1.TabIndex = 0;
+            lblRang1.Text = "1";
+            lblRang1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblAttNom1
+            // 
+            lblAttNom1.AutoEllipsis = true;
+            lblAttNom1.BackColor = System.Drawing.Color.Transparent;
+            lblAttNom1.Font = new System.Drawing.Font("Poppins Light", 9F, System.Drawing.FontStyle.Bold);
+            lblAttNom1.ForeColor = System.Drawing.Color.FromArgb(21, 37, 46);
+            lblAttNom1.Location = new System.Drawing.Point(58, 5);
+            lblAttNom1.Name = "lblAttNom1";
+            lblAttNom1.Size = new System.Drawing.Size(220, 28);
+            lblAttNom1.TabIndex = 1;
+            lblAttNom1.Text = "Mme. Nadia Amrani";
+            // 
+            // lblAttInfo1
+            // 
+            lblAttInfo1.AutoEllipsis = true;
+            lblAttInfo1.BackColor = System.Drawing.Color.Transparent;
+            lblAttInfo1.Font = new System.Drawing.Font("Poppins Light", 7.5F);
+            lblAttInfo1.ForeColor = System.Drawing.Color.FromArgb(100, 116, 128);
+            lblAttInfo1.Location = new System.Drawing.Point(58, 31);
+            lblAttInfo1.Name = "lblAttInfo1";
+            lblAttInfo1.Size = new System.Drawing.Size(220, 24);
+            lblAttInfo1.TabIndex = 2;
+            lblAttInfo1.Text = "Dr. Laurent · Contrôle";
+            // 
+            // lblAttDuree1
+            // 
+            lblAttDuree1.BackColor = System.Drawing.Color.Transparent;
+            lblAttDuree1.Font = new System.Drawing.Font("Poppins Light", 9F);
+            lblAttDuree1.ForeColor = System.Drawing.Color.FromArgb(163, 29, 61);
+            lblAttDuree1.Location = new System.Drawing.Point(282, 15);
+            lblAttDuree1.Name = "lblAttDuree1";
+            lblAttDuree1.Size = new System.Drawing.Size(92, 28);
+            lblAttDuree1.TabIndex = 3;
+            lblAttDuree1.Text = "14 min";
+            lblAttDuree1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // btnAppeler1
+            // 
+            btnAppeler1.BackColor = System.Drawing.Color.Transparent;
+            btnAppeler1.BorderRadius = 12;
+            btnAppeler1.FillColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            btnAppeler1.Font = new System.Drawing.Font("Poppins Light", 8F);
+            btnAppeler1.ForeColor = System.Drawing.Color.White;
+            btnAppeler1.HoverState.FillColor = System.Drawing.Color.FromArgb(0, 91, 107);
+            btnAppeler1.Cursor = System.Windows.Forms.Cursors.Hand;
+            btnAppeler1.Location = new System.Drawing.Point(384, 12);
+            btnAppeler1.Name = "btnAppeler1";
+            btnAppeler1.Size = new System.Drawing.Size(100, 34);
+            btnAppeler1.TabIndex = 4;
+            btnAppeler1.Text = "Appeler";
+            btnAppeler1.Click += btnAppeler_Click;
+            // 
+            // att2
+            // 
+            att2.BackColor = System.Drawing.Color.Transparent;
+            att2.BorderRadius = 12;
+            att2.Controls.Add(btnAppeler2);
+            att2.Controls.Add(lblAttDuree2);
+            att2.Controls.Add(lblAttInfo2);
+            att2.Controls.Add(lblAttNom2);
+            att2.Controls.Add(pnlRang2);
+            att2.FillColor = System.Drawing.Color.FromArgb(247, 249, 251);
+            att2.Margin = new System.Windows.Forms.Padding(0, 0, 0, 6);
+            att2.Name = "att2";
+            att2.Size = new System.Drawing.Size(496, 58);
+            att2.TabIndex = 1;
+            // 
+            // pnlRang2
+            // 
+            pnlRang2.BackColor = System.Drawing.Color.Transparent;
+            pnlRang2.BorderRadius = 18;
+            pnlRang2.Controls.Add(lblRang2);
+            pnlRang2.FillColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            pnlRang2.Location = new System.Drawing.Point(12, 11);
+            pnlRang2.Name = "pnlRang2";
+            pnlRang2.Size = new System.Drawing.Size(36, 36);
+            pnlRang2.TabIndex = 0;
+            // 
+            // lblRang2
+            // 
+            lblRang2.BackColor = System.Drawing.Color.Transparent;
+            lblRang2.Font = new System.Drawing.Font("Poppins Light", 9F, System.Drawing.FontStyle.Bold);
+            lblRang2.ForeColor = System.Drawing.Color.White;
+            lblRang2.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            lblRang2.Location = new System.Drawing.Point(0, 0);
+            lblRang2.Name = "lblRang2";
+            lblRang2.Size = new System.Drawing.Size(36, 36);
+            lblRang2.TabIndex = 0;
+            lblRang2.Text = "2";
+            lblRang2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblAttNom2
+            // 
+            lblAttNom2.AutoEllipsis = true;
+            lblAttNom2.BackColor = System.Drawing.Color.Transparent;
+            lblAttNom2.Font = new System.Drawing.Font("Poppins Light", 9F, System.Drawing.FontStyle.Bold);
+            lblAttNom2.ForeColor = System.Drawing.Color.FromArgb(21, 37, 46);
+            lblAttNom2.Location = new System.Drawing.Point(58, 5);
+            lblAttNom2.Name = "lblAttNom2";
+            lblAttNom2.Size = new System.Drawing.Size(220, 28);
+            lblAttNom2.TabIndex = 1;
+            lblAttNom2.Text = "M. Karim Idrissi";
+            // 
+            // lblAttInfo2
+            // 
+            lblAttInfo2.AutoEllipsis = true;
+            lblAttInfo2.BackColor = System.Drawing.Color.Transparent;
+            lblAttInfo2.Font = new System.Drawing.Font("Poppins Light", 7.5F);
+            lblAttInfo2.ForeColor = System.Drawing.Color.FromArgb(100, 116, 128);
+            lblAttInfo2.Location = new System.Drawing.Point(58, 31);
+            lblAttInfo2.Name = "lblAttInfo2";
+            lblAttInfo2.Size = new System.Drawing.Size(220, 24);
+            lblAttInfo2.TabIndex = 2;
+            lblAttInfo2.Text = "Dr. Tazi · Suivi";
+            // 
+            // lblAttDuree2
+            // 
+            lblAttDuree2.BackColor = System.Drawing.Color.Transparent;
+            lblAttDuree2.Font = new System.Drawing.Font("Poppins Light", 9F);
+            lblAttDuree2.ForeColor = System.Drawing.Color.FromArgb(163, 29, 61);
+            lblAttDuree2.Location = new System.Drawing.Point(282, 15);
+            lblAttDuree2.Name = "lblAttDuree2";
+            lblAttDuree2.Size = new System.Drawing.Size(92, 28);
+            lblAttDuree2.TabIndex = 3;
+            lblAttDuree2.Text = "9 min";
+            lblAttDuree2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // btnAppeler2
+            // 
+            btnAppeler2.BackColor = System.Drawing.Color.Transparent;
+            btnAppeler2.BorderRadius = 12;
+            btnAppeler2.FillColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            btnAppeler2.Font = new System.Drawing.Font("Poppins Light", 8F);
+            btnAppeler2.ForeColor = System.Drawing.Color.White;
+            btnAppeler2.HoverState.FillColor = System.Drawing.Color.FromArgb(0, 91, 107);
+            btnAppeler2.Cursor = System.Windows.Forms.Cursors.Hand;
+            btnAppeler2.Location = new System.Drawing.Point(384, 12);
+            btnAppeler2.Name = "btnAppeler2";
+            btnAppeler2.Size = new System.Drawing.Size(100, 34);
+            btnAppeler2.TabIndex = 4;
+            btnAppeler2.Text = "Appeler";
+            btnAppeler2.Click += btnAppeler_Click;
+            // 
+            // att3
+            // 
+            att3.BackColor = System.Drawing.Color.Transparent;
+            att3.BorderRadius = 12;
+            att3.Controls.Add(btnAppeler3);
+            att3.Controls.Add(lblAttDuree3);
+            att3.Controls.Add(lblAttInfo3);
+            att3.Controls.Add(lblAttNom3);
+            att3.Controls.Add(pnlRang3);
+            att3.FillColor = System.Drawing.Color.FromArgb(247, 249, 251);
+            att3.Margin = new System.Windows.Forms.Padding(0, 0, 0, 6);
+            att3.Name = "att3";
+            att3.Size = new System.Drawing.Size(496, 58);
+            att3.TabIndex = 2;
+            // 
+            // pnlRang3
+            // 
+            pnlRang3.BackColor = System.Drawing.Color.Transparent;
+            pnlRang3.BorderRadius = 18;
+            pnlRang3.Controls.Add(lblRang3);
+            pnlRang3.FillColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            pnlRang3.Location = new System.Drawing.Point(12, 11);
+            pnlRang3.Name = "pnlRang3";
+            pnlRang3.Size = new System.Drawing.Size(36, 36);
+            pnlRang3.TabIndex = 0;
+            // 
+            // lblRang3
+            // 
+            lblRang3.BackColor = System.Drawing.Color.Transparent;
+            lblRang3.Font = new System.Drawing.Font("Poppins Light", 9F, System.Drawing.FontStyle.Bold);
+            lblRang3.ForeColor = System.Drawing.Color.White;
+            lblRang3.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            lblRang3.Location = new System.Drawing.Point(0, 0);
+            lblRang3.Name = "lblRang3";
+            lblRang3.Size = new System.Drawing.Size(36, 36);
+            lblRang3.TabIndex = 0;
+            lblRang3.Text = "3";
+            lblRang3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblAttNom3
+            // 
+            lblAttNom3.AutoEllipsis = true;
+            lblAttNom3.BackColor = System.Drawing.Color.Transparent;
+            lblAttNom3.Font = new System.Drawing.Font("Poppins Light", 9F, System.Drawing.FontStyle.Bold);
+            lblAttNom3.ForeColor = System.Drawing.Color.FromArgb(21, 37, 46);
+            lblAttNom3.Location = new System.Drawing.Point(58, 5);
+            lblAttNom3.Name = "lblAttNom3";
+            lblAttNom3.Size = new System.Drawing.Size(220, 28);
+            lblAttNom3.TabIndex = 1;
+            lblAttNom3.Text = "Mme. Imane Chraibi";
+            // 
+            // lblAttInfo3
+            // 
+            lblAttInfo3.AutoEllipsis = true;
+            lblAttInfo3.BackColor = System.Drawing.Color.Transparent;
+            lblAttInfo3.Font = new System.Drawing.Font("Poppins Light", 7.5F);
+            lblAttInfo3.ForeColor = System.Drawing.Color.FromArgb(100, 116, 128);
+            lblAttInfo3.Location = new System.Drawing.Point(58, 31);
+            lblAttInfo3.Name = "lblAttInfo3";
+            lblAttInfo3.Size = new System.Drawing.Size(220, 24);
+            lblAttInfo3.TabIndex = 2;
+            lblAttInfo3.Text = "Dr. Bennani · Bilan cardiaque";
+            // 
+            // lblAttDuree3
+            // 
+            lblAttDuree3.BackColor = System.Drawing.Color.Transparent;
+            lblAttDuree3.Font = new System.Drawing.Font("Poppins Light", 9F);
+            lblAttDuree3.ForeColor = System.Drawing.Color.FromArgb(163, 29, 61);
+            lblAttDuree3.Location = new System.Drawing.Point(282, 15);
+            lblAttDuree3.Name = "lblAttDuree3";
+            lblAttDuree3.Size = new System.Drawing.Size(92, 28);
+            lblAttDuree3.TabIndex = 3;
+            lblAttDuree3.Text = "4 min";
+            lblAttDuree3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // btnAppeler3
+            // 
+            btnAppeler3.BackColor = System.Drawing.Color.Transparent;
+            btnAppeler3.BorderRadius = 12;
+            btnAppeler3.FillColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            btnAppeler3.Font = new System.Drawing.Font("Poppins Light", 8F);
+            btnAppeler3.ForeColor = System.Drawing.Color.White;
+            btnAppeler3.HoverState.FillColor = System.Drawing.Color.FromArgb(0, 91, 107);
+            btnAppeler3.Cursor = System.Windows.Forms.Cursors.Hand;
+            btnAppeler3.Location = new System.Drawing.Point(384, 12);
+            btnAppeler3.Name = "btnAppeler3";
+            btnAppeler3.Size = new System.Drawing.Size(100, 34);
+            btnAppeler3.TabIndex = 4;
+            btnAppeler3.Text = "Appeler";
+            btnAppeler3.Click += btnAppeler_Click;
+            // 
+            // att4
+            // 
+            att4.BackColor = System.Drawing.Color.Transparent;
+            att4.BorderRadius = 12;
+            att4.Controls.Add(btnAppeler4);
+            att4.Controls.Add(lblAttDuree4);
+            att4.Controls.Add(lblAttInfo4);
+            att4.Controls.Add(lblAttNom4);
+            att4.Controls.Add(pnlRang4);
+            att4.FillColor = System.Drawing.Color.FromArgb(247, 249, 251);
+            att4.Margin = new System.Windows.Forms.Padding(0, 0, 0, 6);
+            att4.Name = "att4";
+            att4.Size = new System.Drawing.Size(496, 58);
+            att4.TabIndex = 3;
+            // 
+            // pnlRang4
+            // 
+            pnlRang4.BackColor = System.Drawing.Color.Transparent;
+            pnlRang4.BorderRadius = 18;
+            pnlRang4.Controls.Add(lblRang4);
+            pnlRang4.FillColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            pnlRang4.Location = new System.Drawing.Point(12, 11);
+            pnlRang4.Name = "pnlRang4";
+            pnlRang4.Size = new System.Drawing.Size(36, 36);
+            pnlRang4.TabIndex = 0;
+            // 
+            // lblRang4
+            // 
+            lblRang4.BackColor = System.Drawing.Color.Transparent;
+            lblRang4.Font = new System.Drawing.Font("Poppins Light", 9F, System.Drawing.FontStyle.Bold);
+            lblRang4.ForeColor = System.Drawing.Color.White;
+            lblRang4.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            lblRang4.Location = new System.Drawing.Point(0, 0);
+            lblRang4.Name = "lblRang4";
+            lblRang4.Size = new System.Drawing.Size(36, 36);
+            lblRang4.TabIndex = 0;
+            lblRang4.Text = "4";
+            lblRang4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblAttNom4
+            // 
+            lblAttNom4.AutoEllipsis = true;
+            lblAttNom4.BackColor = System.Drawing.Color.Transparent;
+            lblAttNom4.Font = new System.Drawing.Font("Poppins Light", 9F, System.Drawing.FontStyle.Bold);
+            lblAttNom4.ForeColor = System.Drawing.Color.FromArgb(21, 37, 46);
+            lblAttNom4.Location = new System.Drawing.Point(58, 5);
+            lblAttNom4.Name = "lblAttNom4";
+            lblAttNom4.Size = new System.Drawing.Size(220, 28);
+            lblAttNom4.TabIndex = 1;
+            lblAttNom4.Text = "M. Youssef Fassi";
+            // 
+            // lblAttInfo4
+            // 
+            lblAttInfo4.AutoEllipsis = true;
+            lblAttInfo4.BackColor = System.Drawing.Color.Transparent;
+            lblAttInfo4.Font = new System.Drawing.Font("Poppins Light", 7.5F);
+            lblAttInfo4.ForeColor = System.Drawing.Color.FromArgb(100, 116, 128);
+            lblAttInfo4.Location = new System.Drawing.Point(58, 31);
+            lblAttInfo4.Name = "lblAttInfo4";
+            lblAttInfo4.Size = new System.Drawing.Size(220, 24);
+            lblAttInfo4.TabIndex = 2;
+            lblAttInfo4.Text = "Dr. Laurent · Consultation";
+            // 
+            // lblAttDuree4
+            // 
+            lblAttDuree4.BackColor = System.Drawing.Color.Transparent;
+            lblAttDuree4.Font = new System.Drawing.Font("Poppins Light", 9F);
+            lblAttDuree4.ForeColor = System.Drawing.Color.FromArgb(163, 29, 61);
+            lblAttDuree4.Location = new System.Drawing.Point(282, 15);
+            lblAttDuree4.Name = "lblAttDuree4";
+            lblAttDuree4.Size = new System.Drawing.Size(92, 28);
+            lblAttDuree4.TabIndex = 3;
+            lblAttDuree4.Text = "1 min";
+            lblAttDuree4.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // btnAppeler4
+            // 
+            btnAppeler4.BackColor = System.Drawing.Color.Transparent;
+            btnAppeler4.BorderRadius = 12;
+            btnAppeler4.FillColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            btnAppeler4.Font = new System.Drawing.Font("Poppins Light", 8F);
+            btnAppeler4.ForeColor = System.Drawing.Color.White;
+            btnAppeler4.HoverState.FillColor = System.Drawing.Color.FromArgb(0, 91, 107);
+            btnAppeler4.Cursor = System.Windows.Forms.Cursors.Hand;
+            btnAppeler4.Location = new System.Drawing.Point(384, 12);
+            btnAppeler4.Name = "btnAppeler4";
+            btnAppeler4.Size = new System.Drawing.Size(100, 34);
+            btnAppeler4.TabIndex = 4;
+            btnAppeler4.Text = "Appeler";
+            btnAppeler4.Click += btnAppeler_Click;
+            // 
+            // cardStats
+            // 
+            cardStats.BackColor = System.Drawing.Color.Transparent;
+            cardStats.BorderColor = System.Drawing.Color.FromArgb(226, 232, 238);
+            cardStats.BorderThickness = 1;
+            cardStats.BorderRadius = 15;
+            cardStats.Controls.Add(lblTitreStats);
+            cardStats.Controls.Add(cpbProgression);
+            cardStats.Controls.Add(lblProgTitre);
+            cardStats.Controls.Add(lblProgDetail);
+            cardStats.Controls.Add(tileRdv);
+            cardStats.Controls.Add(tileAttente);
+            cardStats.Controls.Add(tileTermines);
+            cardStats.Controls.Add(tileAVenir);
+            cardStats.FillColor = System.Drawing.Color.White;
+            cardStats.Location = new System.Drawing.Point(598, 524);
+            cardStats.Name = "cardStats";
+            cardStats.Size = new System.Drawing.Size(330, 340);
+            cardStats.TabIndex = 6;
+            // 
+            // lblTitreStats
+            // 
+            lblTitreStats.BackColor = System.Drawing.Color.Transparent;
+            lblTitreStats.Font = new System.Drawing.Font("Poppins Light", 11F);
+            lblTitreStats.ForeColor = System.Drawing.Color.FromArgb(21, 37, 46);
+            lblTitreStats.Location = new System.Drawing.Point(16, 16);
+            lblTitreStats.Name = "lblTitreStats";
+            lblTitreStats.Size = new System.Drawing.Size(290, 34);
+            lblTitreStats.TabIndex = 0;
+            lblTitreStats.Text = "Activité du jour";
+            // 
+            // cpbProgression
+            // 
+            cpbProgression.Animated = true;
+            cpbProgression.FillColor = System.Drawing.Color.FromArgb(232, 246, 248);
+            cpbProgression.FillThickness = 12;
+            cpbProgression.Font = new System.Drawing.Font("Poppins Light", 12F, System.Drawing.FontStyle.Bold);
+            cpbProgression.ForeColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            cpbProgression.Location = new System.Drawing.Point(16, 56);
+            cpbProgression.Minimum = 0;
+            cpbProgression.Name = "cpbProgression";
+            cpbProgression.ProgressColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            cpbProgression.ProgressColor2 = System.Drawing.Color.FromArgb(58, 226, 219);
+            cpbProgression.ProgressEndCap = System.Drawing.Drawing2D.LineCap.Round;
+            cpbProgression.ProgressStartCap = System.Drawing.Drawing2D.LineCap.Round;
+            cpbProgression.ProgressThickness = 12;
+            cpbProgression.ShowText = true;
+            cpbProgression.Size = new System.Drawing.Size(120, 120);
+            cpbProgression.TabIndex = 1;
+            cpbProgression.Value = 33;
+            // 
+            // lblProgTitre
+            // 
+            lblProgTitre.BackColor = System.Drawing.Color.Transparent;
+            lblProgTitre.Font = new System.Drawing.Font("Poppins Light", 9F);
+            lblProgTitre.ForeColor = System.Drawing.Color.FromArgb(21, 37, 46);
+            lblProgTitre.Location = new System.Drawing.Point(150, 76);
+            lblProgTitre.Name = "lblProgTitre";
+            lblProgTitre.Size = new System.Drawing.Size(170, 56);
+            lblProgTitre.TabIndex = 2;
+            lblProgTitre.Text = "Consultations terminées";
+            // 
+            // lblProgDetail
+            // 
+            lblProgDetail.BackColor = System.Drawing.Color.Transparent;
+            lblProgDetail.Font = new System.Drawing.Font("Poppins Light", 8F);
+            lblProgDetail.ForeColor = System.Drawing.Color.FromArgb(100, 116, 128);
+            lblProgDetail.Location = new System.Drawing.Point(150, 132);
+            lblProgDetail.Name = "lblProgDetail";
+            lblProgDetail.Size = new System.Drawing.Size(170, 28);
+            lblProgDetail.TabIndex = 3;
+            lblProgDetail.Text = "3 sur 9 rendez-vous";
+            // 
+            // tileRdv
+            // 
+            tileRdv.BackColor = System.Drawing.Color.Transparent;
+            tileRdv.BorderRadius = 12;
+            tileRdv.Controls.Add(lblLibRdv);
+            tileRdv.Controls.Add(lblValRdv);
+            tileRdv.FillColor = System.Drawing.Color.FromArgb(232, 246, 248);
+            tileRdv.Location = new System.Drawing.Point(16, 192);
+            tileRdv.Name = "tileRdv";
+            tileRdv.Size = new System.Drawing.Size(141, 62);
+            tileRdv.TabIndex = 4;
+            // 
+            // lblValRdv
+            // 
+            lblValRdv.BackColor = System.Drawing.Color.Transparent;
+            lblValRdv.Font = new System.Drawing.Font("Poppins Light", 13F, System.Drawing.FontStyle.Bold);
+            lblValRdv.ForeColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            lblValRdv.Location = new System.Drawing.Point(10, 2);
+            lblValRdv.Name = "lblValRdv";
+            lblValRdv.Size = new System.Drawing.Size(120, 34);
+            lblValRdv.TabIndex = 0;
+            lblValRdv.Text = "9";
+            // 
+            // lblLibRdv
+            // 
+            lblLibRdv.BackColor = System.Drawing.Color.Transparent;
+            lblLibRdv.Font = new System.Drawing.Font("Poppins Light", 7.5F);
+            lblLibRdv.ForeColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            lblLibRdv.Location = new System.Drawing.Point(10, 34);
+            lblLibRdv.Name = "lblLibRdv";
+            lblLibRdv.Size = new System.Drawing.Size(126, 24);
+            lblLibRdv.TabIndex = 1;
+            lblLibRdv.Text = "RDV aujourd'hui";
+            // 
+            // tileAttente
+            // 
+            tileAttente.BackColor = System.Drawing.Color.Transparent;
+            tileAttente.BorderRadius = 12;
+            tileAttente.Controls.Add(lblLibAttente);
+            tileAttente.Controls.Add(lblValAttente);
+            tileAttente.FillColor = System.Drawing.Color.FromArgb(255, 241, 194);
+            tileAttente.Location = new System.Drawing.Point(173, 192);
+            tileAttente.Name = "tileAttente";
+            tileAttente.Size = new System.Drawing.Size(141, 62);
+            tileAttente.TabIndex = 5;
+            // 
+            // lblValAttente
+            // 
+            lblValAttente.BackColor = System.Drawing.Color.Transparent;
+            lblValAttente.Font = new System.Drawing.Font("Poppins Light", 13F, System.Drawing.FontStyle.Bold);
+            lblValAttente.ForeColor = System.Drawing.Color.FromArgb(146, 94, 0);
+            lblValAttente.Location = new System.Drawing.Point(10, 2);
+            lblValAttente.Name = "lblValAttente";
+            lblValAttente.Size = new System.Drawing.Size(120, 34);
+            lblValAttente.TabIndex = 0;
+            lblValAttente.Text = "3";
+            // 
+            // lblLibAttente
+            // 
+            lblLibAttente.BackColor = System.Drawing.Color.Transparent;
+            lblLibAttente.Font = new System.Drawing.Font("Poppins Light", 7.5F);
+            lblLibAttente.ForeColor = System.Drawing.Color.FromArgb(146, 94, 0);
+            lblLibAttente.Location = new System.Drawing.Point(10, 34);
+            lblLibAttente.Name = "lblLibAttente";
+            lblLibAttente.Size = new System.Drawing.Size(126, 24);
+            lblLibAttente.TabIndex = 1;
+            lblLibAttente.Text = "En attente";
+            // 
+            // tileTermines
+            // 
+            tileTermines.BackColor = System.Drawing.Color.Transparent;
+            tileTermines.BorderRadius = 12;
+            tileTermines.Controls.Add(lblLibTermines);
+            tileTermines.Controls.Add(lblValTermines);
+            tileTermines.FillColor = System.Drawing.Color.FromArgb(227, 244, 230);
+            tileTermines.Location = new System.Drawing.Point(16, 264);
+            tileTermines.Name = "tileTermines";
+            tileTermines.Size = new System.Drawing.Size(141, 62);
+            tileTermines.TabIndex = 6;
+            // 
+            // lblValTermines
+            // 
+            lblValTermines.BackColor = System.Drawing.Color.Transparent;
+            lblValTermines.Font = new System.Drawing.Font("Poppins Light", 13F, System.Drawing.FontStyle.Bold);
+            lblValTermines.ForeColor = System.Drawing.Color.FromArgb(30, 120, 60);
+            lblValTermines.Location = new System.Drawing.Point(10, 2);
+            lblValTermines.Name = "lblValTermines";
+            lblValTermines.Size = new System.Drawing.Size(120, 34);
+            lblValTermines.TabIndex = 0;
+            lblValTermines.Text = "2";
+            // 
+            // lblLibTermines
+            // 
+            lblLibTermines.BackColor = System.Drawing.Color.Transparent;
+            lblLibTermines.Font = new System.Drawing.Font("Poppins Light", 7.5F);
+            lblLibTermines.ForeColor = System.Drawing.Color.FromArgb(30, 120, 60);
+            lblLibTermines.Location = new System.Drawing.Point(10, 34);
+            lblLibTermines.Name = "lblLibTermines";
+            lblLibTermines.Size = new System.Drawing.Size(126, 24);
+            lblLibTermines.TabIndex = 1;
+            lblLibTermines.Text = "Terminés";
+            // 
+            // tileAVenir
+            // 
+            tileAVenir.BackColor = System.Drawing.Color.Transparent;
+            tileAVenir.BorderRadius = 12;
+            tileAVenir.Controls.Add(lblLibAVenir);
+            tileAVenir.Controls.Add(lblValAVenir);
+            tileAVenir.FillColor = System.Drawing.Color.FromArgb(255, 224, 224);
+            tileAVenir.Location = new System.Drawing.Point(173, 264);
+            tileAVenir.Name = "tileAVenir";
+            tileAVenir.Size = new System.Drawing.Size(141, 62);
+            tileAVenir.TabIndex = 7;
+            // 
+            // lblValAVenir
+            // 
+            lblValAVenir.BackColor = System.Drawing.Color.Transparent;
+            lblValAVenir.Font = new System.Drawing.Font("Poppins Light", 13F, System.Drawing.FontStyle.Bold);
+            lblValAVenir.ForeColor = System.Drawing.Color.FromArgb(163, 29, 61);
+            lblValAVenir.Location = new System.Drawing.Point(10, 2);
+            lblValAVenir.Name = "lblValAVenir";
+            lblValAVenir.Size = new System.Drawing.Size(120, 34);
+            lblValAVenir.TabIndex = 0;
+            lblValAVenir.Text = "3";
+            // 
+            // lblLibAVenir
+            // 
+            lblLibAVenir.BackColor = System.Drawing.Color.Transparent;
+            lblLibAVenir.Font = new System.Drawing.Font("Poppins Light", 7.5F);
+            lblLibAVenir.ForeColor = System.Drawing.Color.FromArgb(163, 29, 61);
+            lblLibAVenir.Location = new System.Drawing.Point(10, 34);
+            lblLibAVenir.Name = "lblLibAVenir";
+            lblLibAVenir.Size = new System.Drawing.Size(126, 24);
+            lblLibAVenir.TabIndex = 1;
+            lblLibAVenir.Text = "À venir";
             // 
             // cardRdv
             // 
@@ -577,10 +1328,13 @@
             // 
             // flpRdv
             // 
+            flpRdv.AutoSize = true;
             flpRdv.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             flpRdv.Controls.Add(rdv1);
             flpRdv.Controls.Add(rdv2);
             flpRdv.Controls.Add(rdv3);
+            flpRdv.Controls.Add(rdv4);
+            flpRdv.Controls.Add(rdv5);
             flpRdv.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
             flpRdv.Location = new System.Drawing.Point(0, 0);
             flpRdv.Margin = new System.Windows.Forms.Padding(0);
@@ -626,6 +1380,7 @@
             btndetails1.Size = new System.Drawing.Size(59, 57);
             btndetails1.TabIndex = 5;
             btndetails1.Text = "›";
+            btndetails1.Click += btnDetailsRdv_Click;
             // 
             // lblPatient1
             // 
@@ -721,6 +1476,7 @@
             btndetails2.Size = new System.Drawing.Size(59, 57);
             btndetails2.TabIndex = 6;
             btndetails2.Text = "›";
+            btndetails2.Click += btnDetailsRdv_Click;
             // 
             // lblPatient2
             // 
@@ -815,6 +1571,7 @@
             btndetails3.Size = new System.Drawing.Size(59, 57);
             btndetails3.TabIndex = 7;
             btndetails3.Text = "›";
+            btndetails3.Click += btnDetailsRdv_Click;
             // 
             // lblPatient3
             // 
@@ -874,6 +1631,178 @@
             lblNum3.Text = "nrJ";
             lblNum3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
+            // rdv4
+            // 
+            rdv4.BorderRadius = 14;
+            rdv4.Controls.Add(btndetails4);
+            rdv4.Controls.Add(lblPatient4);
+            rdv4.Controls.Add(lblHoraire4);
+            rdv4.Controls.Add(pnldate4);
+            rdv4.FillColor = System.Drawing.Color.FromArgb(227, 244, 230);
+            rdv4.Margin = new System.Windows.Forms.Padding(0, 0, 0, 8);
+            rdv4.Name = "rdv4";
+            rdv4.Size = new System.Drawing.Size(298, 82);
+            rdv4.TabIndex = 4;
+            // 
+            // btndetails4
+            // 
+            btndetails4.BackColor = System.Drawing.Color.Transparent;
+            btndetails4.BorderRadius = 14;
+            btndetails4.FillColor = System.Drawing.Color.Transparent;
+            btndetails4.Font = new System.Drawing.Font("Poppins Light", 20F, System.Drawing.FontStyle.Bold);
+            btndetails4.ForeColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            btndetails4.Cursor = System.Windows.Forms.Cursors.Hand;
+            btndetails4.Location = new System.Drawing.Point(239, 8);
+            btndetails4.Margin = new System.Windows.Forms.Padding(0);
+            btndetails4.Name = "btndetails4";
+            btndetails4.Size = new System.Drawing.Size(59, 57);
+            btndetails4.TabIndex = 0;
+            btndetails4.Text = "›";
+            btndetails4.Click += btnDetailsRdv_Click;
+            // 
+            // lblPatient4
+            // 
+            lblPatient4.AutoEllipsis = true;
+            lblPatient4.BackColor = System.Drawing.Color.Transparent;
+            lblPatient4.Font = new System.Drawing.Font("Poppins Light", 9F);
+            lblPatient4.ForeColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            lblPatient4.Location = new System.Drawing.Point(70, 12);
+            lblPatient4.Name = "lblPatient4";
+            lblPatient4.Size = new System.Drawing.Size(170, 32);
+            lblPatient4.TabIndex = 1;
+            lblPatient4.Text = "Mme. Salma Alaoui";
+            // 
+            // lblHoraire4
+            // 
+            lblHoraire4.BackColor = System.Drawing.Color.Transparent;
+            lblHoraire4.Font = new System.Drawing.Font("Poppins Light", 8F);
+            lblHoraire4.ForeColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            lblHoraire4.Location = new System.Drawing.Point(70, 44);
+            lblHoraire4.Name = "lblHoraire4";
+            lblHoraire4.Size = new System.Drawing.Size(170, 28);
+            lblHoraire4.TabIndex = 2;
+            lblHoraire4.Text = "15:30 · Dr. Bennani";
+            // 
+            // pnldate4
+            // 
+            pnldate4.BackColor = System.Drawing.Color.Transparent;
+            pnldate4.BorderRadius = 10;
+            pnldate4.Controls.Add(lblJour4);
+            pnldate4.Controls.Add(lblNum4);
+            pnldate4.FillColor = System.Drawing.Color.White;
+            pnldate4.Location = new System.Drawing.Point(10, 15);
+            pnldate4.Name = "pnldate4";
+            pnldate4.Size = new System.Drawing.Size(52, 52);
+            pnldate4.TabIndex = 3;
+            // 
+            // lblJour4
+            // 
+            lblJour4.Font = new System.Drawing.Font("Poppins Light", 8F);
+            lblJour4.ForeColor = System.Drawing.Color.FromArgb(163, 29, 61);
+            lblJour4.Location = new System.Drawing.Point(0, 28);
+            lblJour4.Name = "lblJour4";
+            lblJour4.Size = new System.Drawing.Size(52, 22);
+            lblJour4.TabIndex = 1;
+            lblJour4.Text = "Nj";
+            lblJour4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblNum4
+            // 
+            lblNum4.Font = new System.Drawing.Font("Poppins Light", 10F);
+            lblNum4.ForeColor = System.Drawing.Color.FromArgb(163, 29, 61);
+            lblNum4.Location = new System.Drawing.Point(0, 2);
+            lblNum4.Name = "lblNum4";
+            lblNum4.Size = new System.Drawing.Size(52, 30);
+            lblNum4.TabIndex = 0;
+            lblNum4.Text = "nrJ";
+            lblNum4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // rdv5
+            // 
+            rdv5.BorderRadius = 14;
+            rdv5.Controls.Add(btndetails5);
+            rdv5.Controls.Add(lblPatient5);
+            rdv5.Controls.Add(lblHoraire5);
+            rdv5.Controls.Add(pnldate5);
+            rdv5.FillColor = System.Drawing.Color.FromArgb(227, 244, 230);
+            rdv5.Margin = new System.Windows.Forms.Padding(0, 0, 0, 8);
+            rdv5.Name = "rdv5";
+            rdv5.Size = new System.Drawing.Size(298, 82);
+            rdv5.TabIndex = 5;
+            // 
+            // btndetails5
+            // 
+            btndetails5.BackColor = System.Drawing.Color.Transparent;
+            btndetails5.BorderRadius = 14;
+            btndetails5.FillColor = System.Drawing.Color.Transparent;
+            btndetails5.Font = new System.Drawing.Font("Poppins Light", 20F, System.Drawing.FontStyle.Bold);
+            btndetails5.ForeColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            btndetails5.Cursor = System.Windows.Forms.Cursors.Hand;
+            btndetails5.Location = new System.Drawing.Point(239, 8);
+            btndetails5.Margin = new System.Windows.Forms.Padding(0);
+            btndetails5.Name = "btndetails5";
+            btndetails5.Size = new System.Drawing.Size(59, 57);
+            btndetails5.TabIndex = 0;
+            btndetails5.Text = "›";
+            btndetails5.Click += btnDetailsRdv_Click;
+            // 
+            // lblPatient5
+            // 
+            lblPatient5.AutoEllipsis = true;
+            lblPatient5.BackColor = System.Drawing.Color.Transparent;
+            lblPatient5.Font = new System.Drawing.Font("Poppins Light", 9F);
+            lblPatient5.ForeColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            lblPatient5.Location = new System.Drawing.Point(70, 12);
+            lblPatient5.Name = "lblPatient5";
+            lblPatient5.Size = new System.Drawing.Size(170, 32);
+            lblPatient5.TabIndex = 1;
+            lblPatient5.Text = "M. Omar Berrada";
+            // 
+            // lblHoraire5
+            // 
+            lblHoraire5.BackColor = System.Drawing.Color.Transparent;
+            lblHoraire5.Font = new System.Drawing.Font("Poppins Light", 8F);
+            lblHoraire5.ForeColor = System.Drawing.Color.FromArgb(14, 110, 128);
+            lblHoraire5.Location = new System.Drawing.Point(70, 44);
+            lblHoraire5.Name = "lblHoraire5";
+            lblHoraire5.Size = new System.Drawing.Size(170, 28);
+            lblHoraire5.TabIndex = 2;
+            lblHoraire5.Text = "16:00 · Dr. Tazi";
+            // 
+            // pnldate5
+            // 
+            pnldate5.BackColor = System.Drawing.Color.Transparent;
+            pnldate5.BorderRadius = 10;
+            pnldate5.Controls.Add(lblJour5);
+            pnldate5.Controls.Add(lblNum5);
+            pnldate5.FillColor = System.Drawing.Color.White;
+            pnldate5.Location = new System.Drawing.Point(10, 15);
+            pnldate5.Name = "pnldate5";
+            pnldate5.Size = new System.Drawing.Size(52, 52);
+            pnldate5.TabIndex = 3;
+            // 
+            // lblJour5
+            // 
+            lblJour5.Font = new System.Drawing.Font("Poppins Light", 8F);
+            lblJour5.ForeColor = System.Drawing.Color.FromArgb(163, 29, 61);
+            lblJour5.Location = new System.Drawing.Point(0, 28);
+            lblJour5.Name = "lblJour5";
+            lblJour5.Size = new System.Drawing.Size(52, 22);
+            lblJour5.TabIndex = 1;
+            lblJour5.Text = "Nj";
+            lblJour5.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblNum5
+            // 
+            lblNum5.Font = new System.Drawing.Font("Poppins Light", 10F);
+            lblNum5.ForeColor = System.Drawing.Color.FromArgb(163, 29, 61);
+            lblNum5.Location = new System.Drawing.Point(0, 2);
+            lblNum5.Name = "lblNum5";
+            lblNum5.Size = new System.Drawing.Size(52, 30);
+            lblNum5.TabIndex = 0;
+            lblNum5.Text = "nrJ";
+            lblNum5.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
             // btnRdvHaut
             // 
             btnRdvHaut.BorderRadius = 12;
@@ -920,7 +1849,7 @@
             lblDateRdv.ForeColor = System.Drawing.Color.FromArgb(21, 37, 46);
             lblDateRdv.Location = new System.Drawing.Point(17, 56);
             lblDateRdv.Name = "lblDateRdv";
-            lblDateRdv.Size = new System.Drawing.Size(190, 24);
+            lblDateRdv.Size = new System.Drawing.Size(226, 32);
             lblDateRdv.TabIndex = 2;
             lblDateRdv.Text = "Lundi 14 décembre 2026";
             // 
@@ -930,13 +1859,14 @@
             lnkToutVoir.Font = new System.Drawing.Font("Poppins Light", 9F, System.Drawing.FontStyle.Bold);
             lnkToutVoir.LinkBehavior = System.Windows.Forms.LinkBehavior.NeverUnderline;
             lnkToutVoir.LinkColor = System.Drawing.Color.FromArgb(0, 91, 107);
-            lnkToutVoir.Location = new System.Drawing.Point(244, 16);
+            lnkToutVoir.Location = new System.Drawing.Point(226, 16);
             lnkToutVoir.Name = "lnkToutVoir";
-            lnkToutVoir.Size = new System.Drawing.Size(70, 24);
+            lnkToutVoir.Size = new System.Drawing.Size(92, 36);
             lnkToutVoir.TabIndex = 1;
             lnkToutVoir.TabStop = true;
             lnkToutVoir.Text = "Tout voir";
             lnkToutVoir.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            lnkToutVoir.LinkClicked += lnkToutVoir_LinkClicked;
             // 
             // lblTitreRdv
             // 
@@ -944,7 +1874,7 @@
             lblTitreRdv.ForeColor = System.Drawing.Color.FromArgb(21, 37, 46);
             lblTitreRdv.Location = new System.Drawing.Point(16, 16);
             lblTitreRdv.Name = "lblTitreRdv";
-            lblTitreRdv.Size = new System.Drawing.Size(176, 24);
+            lblTitreRdv.Size = new System.Drawing.Size(220, 36);
             lblTitreRdv.TabIndex = 0;
             lblTitreRdv.Text = "Rendez-vous du jour";
             // 
@@ -985,6 +1915,7 @@
             AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             AutoScroll = true;
             BackColor = System.Drawing.Color.White;
+            Controls.Add(cardStats);
             Controls.Add(lnkPlanning);
             Controls.Add(label6);
             Controls.Add(cardRdv);
@@ -1026,6 +1957,25 @@
             rdv3.ResumeLayout(false);
             rdv3.PerformLayout();
             pnldate3.ResumeLayout(false);
+            pnlNbAttente.ResumeLayout(false);
+            flpAttente.ResumeLayout(false);
+            att1.ResumeLayout(false);
+            pnlRang1.ResumeLayout(false);
+            att2.ResumeLayout(false);
+            pnlRang2.ResumeLayout(false);
+            att3.ResumeLayout(false);
+            pnlRang3.ResumeLayout(false);
+            att4.ResumeLayout(false);
+            pnlRang4.ResumeLayout(false);
+            cardStats.ResumeLayout(false);
+            tileRdv.ResumeLayout(false);
+            tileAttente.ResumeLayout(false);
+            tileTermines.ResumeLayout(false);
+            tileAVenir.ResumeLayout(false);
+            rdv4.ResumeLayout(false);
+            pnldate4.ResumeLayout(false);
+            rdv5.ResumeLayout(false);
+            pnldate5.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
 
@@ -1093,5 +2043,71 @@
         private Guna.UI2.WinForms.Guna2Button btndetails3;
         private System.Windows.Forms.Label lblPatient3;
         private System.Windows.Forms.Label lblHoraire3;
+        private System.Windows.Forms.Label lblTitreAttente;
+        private Guna.UI2.WinForms.Guna2Panel pnlNbAttente;
+        private System.Windows.Forms.Label lblNbAttente;
+        private System.Windows.Forms.Label lblDelaiMoyen;
+        private Guna.UI2.WinForms.Guna2Separator sepAttente;
+        private System.Windows.Forms.FlowLayoutPanel flpAttente;
+        private System.Windows.Forms.Label lblAucunAttente;
+        private Guna.UI2.WinForms.Guna2Panel att1;
+        private Guna.UI2.WinForms.Guna2Panel pnlRang1;
+        private System.Windows.Forms.Label lblRang1;
+        private System.Windows.Forms.Label lblAttNom1;
+        private System.Windows.Forms.Label lblAttInfo1;
+        private System.Windows.Forms.Label lblAttDuree1;
+        private Guna.UI2.WinForms.Guna2Button btnAppeler1;
+        private Guna.UI2.WinForms.Guna2Panel att2;
+        private Guna.UI2.WinForms.Guna2Panel pnlRang2;
+        private System.Windows.Forms.Label lblRang2;
+        private System.Windows.Forms.Label lblAttNom2;
+        private System.Windows.Forms.Label lblAttInfo2;
+        private System.Windows.Forms.Label lblAttDuree2;
+        private Guna.UI2.WinForms.Guna2Button btnAppeler2;
+        private Guna.UI2.WinForms.Guna2Panel att3;
+        private Guna.UI2.WinForms.Guna2Panel pnlRang3;
+        private System.Windows.Forms.Label lblRang3;
+        private System.Windows.Forms.Label lblAttNom3;
+        private System.Windows.Forms.Label lblAttInfo3;
+        private System.Windows.Forms.Label lblAttDuree3;
+        private Guna.UI2.WinForms.Guna2Button btnAppeler3;
+        private Guna.UI2.WinForms.Guna2Panel att4;
+        private Guna.UI2.WinForms.Guna2Panel pnlRang4;
+        private System.Windows.Forms.Label lblRang4;
+        private System.Windows.Forms.Label lblAttNom4;
+        private System.Windows.Forms.Label lblAttInfo4;
+        private System.Windows.Forms.Label lblAttDuree4;
+        private Guna.UI2.WinForms.Guna2Button btnAppeler4;
+        private Guna.UI2.WinForms.Guna2Panel cardStats;
+        private System.Windows.Forms.Label lblTitreStats;
+        private Guna.UI2.WinForms.Guna2CircleProgressBar cpbProgression;
+        private System.Windows.Forms.Label lblProgTitre;
+        private System.Windows.Forms.Label lblProgDetail;
+        private Guna.UI2.WinForms.Guna2Panel tileRdv;
+        private System.Windows.Forms.Label lblValRdv;
+        private System.Windows.Forms.Label lblLibRdv;
+        private Guna.UI2.WinForms.Guna2Panel tileAttente;
+        private System.Windows.Forms.Label lblValAttente;
+        private System.Windows.Forms.Label lblLibAttente;
+        private Guna.UI2.WinForms.Guna2Panel tileTermines;
+        private System.Windows.Forms.Label lblValTermines;
+        private System.Windows.Forms.Label lblLibTermines;
+        private Guna.UI2.WinForms.Guna2Panel tileAVenir;
+        private System.Windows.Forms.Label lblValAVenir;
+        private System.Windows.Forms.Label lblLibAVenir;
+        private Guna.UI2.WinForms.Guna2Panel rdv4;
+        private Guna.UI2.WinForms.Guna2Button btndetails4;
+        private System.Windows.Forms.Label lblPatient4;
+        private System.Windows.Forms.Label lblHoraire4;
+        private Guna.UI2.WinForms.Guna2Panel pnldate4;
+        private System.Windows.Forms.Label lblJour4;
+        private System.Windows.Forms.Label lblNum4;
+        private Guna.UI2.WinForms.Guna2Panel rdv5;
+        private Guna.UI2.WinForms.Guna2Button btndetails5;
+        private System.Windows.Forms.Label lblPatient5;
+        private System.Windows.Forms.Label lblHoraire5;
+        private Guna.UI2.WinForms.Guna2Panel pnldate5;
+        private System.Windows.Forms.Label lblJour5;
+        private System.Windows.Forms.Label lblNum5;
     }
 }

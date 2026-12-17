@@ -39,9 +39,30 @@ namespace MediCabinet
             btnMedecin.Checked = true;
             AfficherPage(new UcMedecin());
         }
+        public void AllerVersCalendrier()
+        {
+            guna2Button2.Checked = true;
+            AfficherPage(new UcCalendrier());
+        }
+        public void AllerVersPatients()
+        {
+            guna2Button4.Checked = true;
+            AfficherPage(new UcPatients());
+        }
+        private void btnNouveauRdv_Click(object sender, EventArgs e)
+        {
+            using (var frm = new MediCabinet.Forms.FrmNouveauRdv(DateTime.Today))
+            {
+                if (frm.ShowDialog(this) != DialogResult.OK) return;
+            }
+            // recharge la page affichée pour voir le nouveau rendez-vous
+            if (pnlContent.Controls.Count > 0 && pnlContent.Controls[0] is UcCalendrier) AfficherPage(new UcCalendrier());
+            else if (pnlContent.Controls.Count > 0 && pnlContent.Controls[0] is UcDashbord) AfficherPage(new UcDashbord());
+        }
+
         private void Form1_Load(object sender, EventArgs e)
         {
-
+            AfficherPage(new UcDashbord());   // page d'accueil
         }
 
         private void guna2Panel1_Paint(object sender, PaintEventArgs e)
@@ -70,6 +91,11 @@ namespace MediCabinet
         }
 
         private void pnlContent_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void label2_Click(object sender, EventArgs e)
         {
 
         }
