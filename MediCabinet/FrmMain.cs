@@ -17,7 +17,7 @@ namespace MediCabinet
         private void btnCalendrier_Click(object sender, EventArgs e) { AfficherPage(new UcCalendrier()); }
         private void btnPatients_Click(object sender, EventArgs e) { AfficherPage(new UcPatients()); }
         private void btnMedecins_Click(object sender, EventArgs e) { AfficherPage(new UcMedecin()); }
-        private void btnMedicaments_Click(object sender, EventArgs e) { AfficherPage(new Login()); }
+        private void btnMedicaments_Click(object sender, EventArgs e) { AfficherPage(new UcMedicament()); }
         private void btnQuitter_Click(object sender, EventArgs e) { Application.Exit(); }
         public FrmMain()
         {
@@ -41,7 +41,7 @@ namespace MediCabinet
         }
         private void Form1_Load(object sender, EventArgs e)
         {
-        
+
         }
 
         private void guna2Panel1_Paint(object sender, PaintEventArgs e)
@@ -65,6 +65,11 @@ namespace MediCabinet
         }
 
         private void guna2PictureBox2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pnlContent_Paint(object sender, PaintEventArgs e)
         {
 
         }
